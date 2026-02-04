@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(to right, #ffd1e8, #cce7ff);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: #fff;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #ff5fa2;
+}
+
+/* SECTION */
+.section {
+    min-height: 100vh;
+    padding: 60px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+
+.section p {
+    max-width: 750px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.section ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+/* SPARKLE EFFECT */
+.section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle, rgba(255,255,255,0.6) 1px, transparent 1px),
+        radial-gradient(circle, rgba(255,255,255,0.4) 1px, transparent 1px);
+    background-size: 60px 60px, 100px 100px;
+    animation: sparkle 12s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes sparkle {
+    from { background-position: 0 0, 50px 50px; }
+    to { background-position: 200px 200px, 250px 250px; }
+}
+
+/* COLORS */
+.about { background: linear-gradient(135deg, #ffd1e8, #cce7ff); }
+.speaknow { background: #c8a2d8; color: white; }
+.fearless { background: #f4c430; }
+.red { background: #c0392b; color: white; }
+.era1989 { background: #7ec8e3; }
+.reputation { background: #1e1e1e; color: white; }
+.lover { background: #ffb6d9; }
+.evermore { background: #9b8b7a; color: white; }
+.ttpd { background: #eae6df; }
+.showgirl { background: #f2a7c6; }
+
+/* FOOTER */
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .section h2 {
+        font-size: 1.8rem;
+    }
+}
